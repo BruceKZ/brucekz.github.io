@@ -150,6 +150,13 @@ export const sidebar = {
                         '/tech/monitor.md',
                     ],
                 },
+                {
+                    text: 'macOS',
+                    collapsed: false,
+                    items: [
+                        '/tech/chrome_ai_mode.md',
+                    ],
+                },
             ],
         },
     ],

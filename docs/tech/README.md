@@ -20,3 +20,7 @@ Contents
 ## Hardware
 
 - [Multi Device Single Monitor](./monitor.md)
+
+## macOS
+
+- [在 macOS 上关掉 Chrome 的 AI Mode](./chrome_ai_mode.md)
